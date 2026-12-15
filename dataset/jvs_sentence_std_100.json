@@ -1,0 +1,3498 @@
+{
+  "thresholds": {
+    "pass_90": 0.8375137186159729,
+    "pass_92": 0.7993124634890839,
+    "pass_95": 0.7264784220845116
+  },
+  "down_st": 4.0,
+  "build_speakers": 78,
+  "hold_speakers": 20,
+  "sentences": {
+    "VOICEACTRESS100_001": {
+      "morae": 46,
+      "n_speakers": 97,
+      "downsteps": [
+        8,
+        16,
+        29,
+        34
+      ],
+      "n_build": 77,
+      "downstep_bounds": [
+        -4.483,
+        -2.809,
+        -2.848,
+        -2.369
+      ],
+      "bound_q": 98.0,
+      "bound_n": 77,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        77,
+        77,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_002": {
+      "morae": 52,
+      "n_speakers": 98,
+      "downsteps": [
+        25,
+        31
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.769,
+        -2.587
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        76
+      ]
+    },
+    "VOICEACTRESS100_003": {
+      "morae": 40,
+      "n_speakers": 98,
+      "downsteps": [
+        8
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.29
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_004": {
+      "morae": 38,
+      "n_speakers": 98,
+      "downsteps": [
+        7,
+        33
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.285,
+        -2.514
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        75
+      ]
+    },
+    "VOICEACTRESS100_005": {
+      "morae": 67,
+      "n_speakers": 98,
+      "downsteps": [
+        21,
+        27,
+        28,
+        45,
+        49,
+        54
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.328,
+        -3.054,
+        -2.817,
+        -3.487,
+        -2.0,
+        -2.496
+      ],
+      "bound_q": 98.67,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.357,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.328,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.212
+        ]
+      ],
+      "pos_alpha": 0.00667,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_006": {
+      "morae": 27,
+      "n_speakers": 98,
+      "downsteps": [
+        8
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.902
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_007": {
+      "morae": 53,
+      "n_speakers": 98,
+      "downsteps": [
+        44,
+        49
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.723,
+        -3.227
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.498
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        73
+      ]
+    },
+    "VOICEACTRESS100_008": {
+      "morae": 46,
+      "n_speakers": 98,
+      "downsteps": [
+        11,
+        15,
+        22,
+        33,
+        36
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.003,
+        -2.888,
+        -2.0,
+        -2.0,
+        -2.519
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.408
+        ],
+        [
+          -1.353,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        76,
+        78
+      ]
+    },
+    "VOICEACTRESS100_009": {
+      "morae": 39,
+      "n_speakers": 98,
+      "downsteps": [
+        6
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -4.801
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_010": {
+      "morae": 28,
+      "n_speakers": 98,
+      "downsteps": [],
+      "n_build": 78,
+      "downstep_bounds": []
+    },
+    "VOICEACTRESS100_011": {
+      "morae": 43,
+      "n_speakers": 98,
+      "downsteps": [
+        18
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.704
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.386
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_012": {
+      "morae": 31,
+      "n_speakers": 98,
+      "downsteps": [
+        17,
+        30
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.52,
+        -2.582
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.263,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        76,
+        68
+      ]
+    },
+    "VOICEACTRESS100_013": {
+      "morae": 30,
+      "n_speakers": 98,
+      "downsteps": [
+        25
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.188
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.284
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_014": {
+      "morae": 20,
+      "n_speakers": 98,
+      "downsteps": [
+        12
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.28
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_015": {
+      "morae": 28,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        8,
+        11
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -4.015,
+        -2.633,
+        -2.0
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        77,
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_016": {
+      "morae": 35,
+      "n_speakers": 98,
+      "downsteps": [
+        10
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_017": {
+      "morae": 37,
+      "n_speakers": 98,
+      "downsteps": [
+        2,
+        18,
+        33
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.805,
+        -2.211
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.499
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        75
+      ]
+    },
+    "VOICEACTRESS100_018": {
+      "morae": 45,
+      "n_speakers": 98,
+      "downsteps": [
+        6
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.171
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_019": {
+      "morae": 51,
+      "n_speakers": 97,
+      "downsteps": [
+        9,
+        37,
+        45
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.125,
+        -2.292,
+        -2.555
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        72
+      ]
+    },
+    "VOICEACTRESS100_020": {
+      "morae": 47,
+      "n_speakers": 98,
+      "downsteps": [
+        13,
+        41
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.342,
+        -2.261
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.254
+        ],
+        [
+          -1.2,
+          1.429
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        76,
+        74
+      ]
+    },
+    "VOICEACTRESS100_021": {
+      "morae": 38,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        9,
+        15
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.822,
+        -3.488,
+        -3.148
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.356,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_022": {
+      "morae": 69,
+      "n_speakers": 97,
+      "downsteps": [
+        3,
+        4,
+        18,
+        28,
+        32,
+        37,
+        56,
+        60
+      ],
+      "n_build": 77,
+      "downstep_bounds": [
+        -3.318,
+        -3.318,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.196,
+        -2.0,
+        -2.42
+      ],
+      "bound_q": 99.0,
+      "bound_n": 77,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.205
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.268,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.853,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.005,
+      "pos_n": [
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_023": {
+      "morae": 39,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        19,
+        27,
+        31
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.915,
+        -2.339,
+        -2.0
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.601
+        ],
+        [
+          -1.975,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_024": {
+      "morae": 50,
+      "n_speakers": 98,
+      "downsteps": [
+        13,
+        18,
+        32,
+        38
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.906,
+        -2.7,
+        -2.458,
+        -3.579
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.517
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        77,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_025": {
+      "morae": 29,
+      "n_speakers": 98,
+      "downsteps": [
+        21
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.891
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_026": {
+      "morae": 25,
+      "n_speakers": 98,
+      "downsteps": [
+        2,
+        10,
+        19
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.917,
+        -4.05,
+        -2.0
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.202,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        76,
+        78
+      ]
+    },
+    "VOICEACTRESS100_027": {
+      "morae": 41,
+      "n_speakers": 98,
+      "downsteps": [
+        14,
+        21
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.324,
+        -3.064
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_028": {
+      "morae": 55,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        8,
+        21,
+        30,
+        46
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.681,
+        -2.729,
+        -3.268,
+        -2.0,
+        -2.0
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.98
+        ],
+        [
+          -1.2,
+          1.78
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_029": {
+      "morae": 52,
+      "n_speakers": 98,
+      "downsteps": [
+        22,
+        35,
+        40
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.054,
+        -3.637,
+        -2.96
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        71,
+        78
+      ]
+    },
+    "VOICEACTRESS100_030": {
+      "morae": 34,
+      "n_speakers": 98,
+      "downsteps": [
+        7,
+        13,
+        23,
+        29
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.362,
+        -3.003,
+        -2.0,
+        -2.682
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        78,
+        78,
+        75
+      ]
+    },
+    "VOICEACTRESS100_031": {
+      "morae": 25,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        22
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.829,
+        -3.726
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        76,
+        61
+      ]
+    },
+    "VOICEACTRESS100_032": {
+      "morae": 60,
+      "n_speakers": 98,
+      "downsteps": [
+        26,
+        50,
+        57
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.422,
+        -3.856
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        74
+      ]
+    },
+    "VOICEACTRESS100_033": {
+      "morae": 22,
+      "n_speakers": 98,
+      "downsteps": [
+        13,
+        20
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.691,
+        -4.263
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        77,
+        36
+      ]
+    },
+    "VOICEACTRESS100_034": {
+      "morae": 25,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        5
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.164,
+        -3.111
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.381,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_035": {
+      "morae": 48,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        16,
+        25,
+        43,
+        44
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.199,
+        -3.593,
+        -2.195,
+        -2.585,
+        -2.585
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.485
+        ],
+        [
+          -1.2,
+          1.636
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        77,
+        75
+      ]
+    },
+    "VOICEACTRESS100_036": {
+      "morae": 46,
+      "n_speakers": 98,
+      "downsteps": [
+        15,
+        33
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.229
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.978,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_037": {
+      "morae": 31,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        4,
+        9,
+        16
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -4.458,
+        -4.458,
+        -2.914,
+        -2.596
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        78,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_038": {
+      "morae": 41,
+      "n_speakers": 98,
+      "downsteps": [
+        6,
+        7,
+        33
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.547,
+        -3.547,
+        -2.784
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        75
+      ]
+    },
+    "VOICEACTRESS100_039": {
+      "morae": 37,
+      "n_speakers": 98,
+      "downsteps": [
+        5,
+        14,
+        15,
+        20,
+        32
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.278,
+        -2.495,
+        -2.661,
+        -2.0,
+        -2.28
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.302
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          2.0
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_040": {
+      "morae": 24,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        10,
+        18
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.03,
+        -2.805
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.751
+        ],
+        [
+          -1.776,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_041": {
+      "morae": 39,
+      "n_speakers": 98,
+      "downsteps": [
+        11,
+        21
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.5,
+        -2.176
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        47
+      ]
+    },
+    "VOICEACTRESS100_042": {
+      "morae": 25,
+      "n_speakers": 98,
+      "downsteps": [
+        23
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.869
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        55
+      ]
+    },
+    "VOICEACTRESS100_043": {
+      "morae": 41,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        25,
+        35
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.277,
+        -2.246,
+        -2.0
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.831,
+          1.2
+        ],
+        [
+          -1.2,
+          1.805
+        ],
+        [
+          -1.2,
+          1.473
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_044": {
+      "morae": 53,
+      "n_speakers": 98,
+      "downsteps": [
+        14,
+        18,
+        23,
+        28,
+        29
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.097,
+        -2.0,
+        -2.365,
+        -2.244,
+        -2.3
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.932
+        ],
+        [
+          -1.2,
+          1.216
+        ],
+        [
+          -1.2,
+          1.385
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        77,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_045": {
+      "morae": 49,
+      "n_speakers": 97,
+      "downsteps": [
+        17,
+        41
+      ],
+      "n_build": 77,
+      "downstep_bounds": [
+        -2.851,
+        -2.856
+      ],
+      "bound_q": 96.0,
+      "bound_n": 77,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.275
+        ],
+        [
+          -1.2,
+          1.245
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_046": {
+      "morae": 31,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        18,
+        19,
+        26
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -3.199,
+        -2.146,
+        -2.229
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.856
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.829,
+          1.2
+        ],
+        [
+          -1.2,
+          1.483
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        78,
+        78,
+        76
+      ]
+    },
+    "VOICEACTRESS100_047": {
+      "morae": 47,
+      "n_speakers": 98,
+      "downsteps": [
+        6,
+        22,
+        37
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.095,
+        -2.115,
+        -2.876
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.638
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_048": {
+      "morae": 50,
+      "n_speakers": 98,
+      "downsteps": [
+        12,
+        18,
+        30
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.956,
+        -2.314,
+        -2.453
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.45
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_049": {
+      "morae": 37,
+      "n_speakers": 98,
+      "downsteps": [
+        18
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.501
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.243
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_050": {
+      "morae": 49,
+      "n_speakers": 98,
+      "downsteps": [
+        17,
+        46
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.554,
+        -2.0
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        39
+      ]
+    },
+    "VOICEACTRESS100_051": {
+      "morae": 30,
+      "n_speakers": 98,
+      "downsteps": [
+        9,
+        18,
+        24
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.634,
+        -2.489,
+        -2.748
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.335
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        77,
+        78,
+        75
+      ]
+    },
+    "VOICEACTRESS100_052": {
+      "morae": 50,
+      "n_speakers": 98,
+      "downsteps": [
+        11,
+        19,
+        24,
+        25,
+        34
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.878,
+        -2.679,
+        -3.252,
+        -3.252,
+        -2.0
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.475,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.439,
+          1.2
+        ],
+        [
+          -1.649,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_053": {
+      "morae": 35,
+      "n_speakers": 98,
+      "downsteps": [
+        2,
+        30
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -5.257,
+        -2.756
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        75
+      ]
+    },
+    "VOICEACTRESS100_054": {
+      "morae": 70,
+      "n_speakers": 98,
+      "downsteps": [
+        20,
+        34,
+        42,
+        64
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.0,
+        -2.09,
+        -3.606
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.321,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_055": {
+      "morae": 24,
+      "n_speakers": 98,
+      "downsteps": [
+        19
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.884
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        76
+      ]
+    },
+    "VOICEACTRESS100_056": {
+      "morae": 43,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        11,
+        12,
+        15,
+        33,
+        36,
+        42
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.573,
+        -2.636,
+        -2.0,
+        -2.0,
+        -2.283,
+        -2.0,
+        -2.0
+      ],
+      "bound_q": 98.86,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.88,
+          1.2
+        ],
+        [
+          -1.2,
+          1.816
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.297,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.00571,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        78,
+        78,
+        40
+      ]
+    },
+    "VOICEACTRESS100_057": {
+      "morae": 33,
+      "n_speakers": 98,
+      "downsteps": [
+        12,
+        24
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.174,
+        -2.875
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_058": {
+      "morae": 38,
+      "n_speakers": 98,
+      "downsteps": [
+        24
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.347
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        73
+      ]
+    },
+    "VOICEACTRESS100_059": {
+      "morae": 40,
+      "n_speakers": 98,
+      "downsteps": [
+        34
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.016
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_060": {
+      "morae": 42,
+      "n_speakers": 98,
+      "downsteps": [
+        2
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -4.72
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_061": {
+      "morae": 47,
+      "n_speakers": 98,
+      "downsteps": [
+        6,
+        7
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.882,
+        -2.986
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_062": {
+      "morae": 43,
+      "n_speakers": 98,
+      "downsteps": [
+        10,
+        17,
+        29
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.365,
+        -2.751,
+        -3.161
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        77,
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_063": {
+      "morae": 28,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        10,
+        21
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.583,
+        -2.0,
+        -2.814
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_064": {
+      "morae": 34,
+      "n_speakers": 98,
+      "downsteps": [],
+      "n_build": 78,
+      "downstep_bounds": []
+    },
+    "VOICEACTRESS100_065": {
+      "morae": 60,
+      "n_speakers": 98,
+      "downsteps": [],
+      "n_build": 78,
+      "downstep_bounds": []
+    },
+    "VOICEACTRESS100_066": {
+      "morae": 45,
+      "n_speakers": 98,
+      "downsteps": [
+        11,
+        18,
+        36
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.717,
+        -2.0
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.415
+        ],
+        [
+          -1.513,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        76,
+        78
+      ]
+    },
+    "VOICEACTRESS100_067": {
+      "morae": 42,
+      "n_speakers": 98,
+      "downsteps": [
+        5,
+        11
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.103,
+        -2.781
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.795,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_068": {
+      "morae": 38,
+      "n_speakers": 98,
+      "downsteps": [
+        13,
+        27
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.984,
+        -3.631
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_069": {
+      "morae": 56,
+      "n_speakers": 98,
+      "downsteps": [
+        35,
+        46,
+        52
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -3.252,
+        -2.0
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.595,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.78
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        72
+      ]
+    },
+    "VOICEACTRESS100_070": {
+      "morae": 47,
+      "n_speakers": 98,
+      "downsteps": [
+        2,
+        3,
+        15,
+        22,
+        33
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.429,
+        -3.243,
+        -2.457,
+        -2.0,
+        -2.53
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.564
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.482
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_071": {
+      "morae": 40,
+      "n_speakers": 98,
+      "downsteps": [
+        7
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -4.221
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_072": {
+      "morae": 41,
+      "n_speakers": 98,
+      "downsteps": [
+        4,
+        29,
+        33,
+        38
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -2.048,
+        -2.0,
+        -2.0
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.256,
+          1.2
+        ],
+        [
+          -1.216,
+          1.2
+        ],
+        [
+          -1.2,
+          1.542
+        ],
+        [
+          -1.2,
+          1.438
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        78,
+        78,
+        50
+      ]
+    },
+    "VOICEACTRESS100_073": {
+      "morae": 39,
+      "n_speakers": 98,
+      "downsteps": [
+        7,
+        22
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.753,
+        -2.452
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.252
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        77,
+        78
+      ]
+    },
+    "VOICEACTRESS100_074": {
+      "morae": 31,
+      "n_speakers": 98,
+      "downsteps": [
+        7,
+        30
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.859,
+        -2.945
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.208
+        ],
+        [
+          -1.274,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        70
+      ]
+    },
+    "VOICEACTRESS100_075": {
+      "morae": 40,
+      "n_speakers": 98,
+      "downsteps": [
+        26,
+        31,
+        35
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.682,
+        -2.163,
+        -2.0
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.645
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_076": {
+      "morae": 54,
+      "n_speakers": 98,
+      "downsteps": [
+        6,
+        14,
+        21,
+        41,
+        50
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.806,
+        -2.0,
+        -2.708,
+        -3.123,
+        -2.639
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.65,
+          1.2
+        ],
+        [
+          -1.742,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        78,
+        78,
+        74
+      ]
+    },
+    "VOICEACTRESS100_077": {
+      "morae": 52,
+      "n_speakers": 98,
+      "downsteps": [
+        15,
+        21,
+        24,
+        29
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.051,
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.397
+        ],
+        [
+          -1.2,
+          1.453
+        ],
+        [
+          -2.0,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        77,
+        78,
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_078": {
+      "morae": 61,
+      "n_speakers": 98,
+      "downsteps": [
+        7,
+        18,
+        29,
+        44,
+        52
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.247,
+        -3.153,
+        -2.0,
+        -2.383,
+        -2.463
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.562,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.758
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        78,
+        78,
+        77,
+        22,
+        76
+      ]
+    },
+    "VOICEACTRESS100_079": {
+      "morae": 51,
+      "n_speakers": 98,
+      "downsteps": [
+        14,
+        23,
+        34,
+        45
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.178,
+        -2.03,
+        -2.316,
+        -2.001
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.672,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.741
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        77,
+        76,
+        76,
+        78
+      ]
+    },
+    "VOICEACTRESS100_080": {
+      "morae": 45,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        18
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.702,
+        -2.737
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.609
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_081": {
+      "morae": 57,
+      "n_speakers": 98,
+      "downsteps": [
+        36
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.819
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_082": {
+      "morae": 43,
+      "n_speakers": 98,
+      "downsteps": [
+        41
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.927
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        51
+      ]
+    },
+    "VOICEACTRESS100_083": {
+      "morae": 35,
+      "n_speakers": 98,
+      "downsteps": [
+        6,
+        10,
+        19
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.25,
+        -2.612,
+        -2.483
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_084": {
+      "morae": 48,
+      "n_speakers": 98,
+      "downsteps": [
+        6,
+        13,
+        21,
+        30
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.948,
+        -2.924,
+        -3.198,
+        -3.265
+      ],
+      "bound_q": 98.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01,
+      "pos_n": [
+        78,
+        76,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_085": {
+      "morae": 63,
+      "n_speakers": 97,
+      "downsteps": [
+        7,
+        12,
+        13,
+        18,
+        32,
+        55
+      ],
+      "n_build": 77,
+      "downstep_bounds": [
+        -2.944,
+        -2.0,
+        -2.0,
+        -2.31,
+        -2.0,
+        -2.395
+      ],
+      "bound_q": 98.67,
+      "bound_n": 77,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.582
+        ],
+        [
+          -1.2,
+          1.411
+        ],
+        [
+          -1.2,
+          1.241
+        ],
+        [
+          -1.6,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.00667,
+      "pos_n": [
+        77,
+        77,
+        77,
+        76,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_086": {
+      "morae": 43,
+      "n_speakers": 97,
+      "downsteps": [],
+      "n_build": 77,
+      "downstep_bounds": []
+    },
+    "VOICEACTRESS100_087": {
+      "morae": 59,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        51
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.597,
+        -3.148
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        10,
+        78
+      ]
+    },
+    "VOICEACTRESS100_088": {
+      "morae": 35,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        18
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.565,
+        -2.985
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_089": {
+      "morae": 40,
+      "n_speakers": 98,
+      "downsteps": [
+        2,
+        9
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.204,
+        -2.845
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.57
+        ],
+        [
+          -1.394,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_090": {
+      "morae": 36,
+      "n_speakers": 98,
+      "downsteps": [
+        5,
+        27
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.209,
+        -3.043
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.352
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        77,
+        78
+      ]
+    },
+    "VOICEACTRESS100_091": {
+      "morae": 22,
+      "n_speakers": 98,
+      "downsteps": [
+        13,
+        18,
+        19
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.0,
+        -3.96,
+        -4.482
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.5
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        70,
+        65
+      ]
+    },
+    "VOICEACTRESS100_092": {
+      "morae": 45,
+      "n_speakers": 98,
+      "downsteps": [
+        13,
+        33,
+        38
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.437,
+        -2.203,
+        -3.632
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.471
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_093": {
+      "morae": 61,
+      "n_speakers": 98,
+      "downsteps": [
+        3,
+        12,
+        21
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.969,
+        -2.0,
+        -2.63
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.637,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        77,
+        78
+      ]
+    },
+    "VOICEACTRESS100_094": {
+      "morae": 82,
+      "n_speakers": 97,
+      "downsteps": [
+        15,
+        44,
+        50,
+        61,
+        69
+      ],
+      "n_build": 77,
+      "downstep_bounds": [
+        -2.0,
+        -2.0,
+        -2.925,
+        -2.463,
+        -2.708
+      ],
+      "bound_q": 98.4,
+      "bound_n": 77,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        77,
+        75,
+        77,
+        77,
+        77
+      ]
+    },
+    "VOICEACTRESS100_095": {
+      "morae": 50,
+      "n_speakers": 97,
+      "downsteps": [
+        3,
+        17,
+        31
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.656,
+        -2.294,
+        -2.576
+      ],
+      "bound_q": 97.33,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.561
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.01333,
+      "pos_n": [
+        78,
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_096": {
+      "morae": 54,
+      "n_speakers": 98,
+      "downsteps": [
+        7,
+        14,
+        15,
+        24,
+        47
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.609,
+        -3.085,
+        -3.085,
+        -2.0,
+        -2.0
+      ],
+      "bound_q": 98.4,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.425,
+          1.2
+        ],
+        [
+          -1.2,
+          1.301
+        ],
+        [
+          -1.2,
+          1.413
+        ]
+      ],
+      "pos_alpha": 0.008,
+      "pos_n": [
+        71,
+        77,
+        77,
+        78,
+        77
+      ]
+    },
+    "VOICEACTRESS100_097": {
+      "morae": 59,
+      "n_speakers": 98,
+      "downsteps": [
+        19,
+        42
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -3.146,
+        -2.922
+      ],
+      "bound_q": 96.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.396
+        ]
+      ],
+      "pos_alpha": 0.02,
+      "pos_n": [
+        78,
+        78
+      ]
+    },
+    "VOICEACTRESS100_098": {
+      "morae": 39,
+      "n_speakers": 98,
+      "downsteps": [
+        18
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.989
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_099": {
+      "morae": 29,
+      "n_speakers": 98,
+      "downsteps": [
+        5
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -4.532
+      ],
+      "bound_q": 92.0,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.04,
+      "pos_n": [
+        78
+      ]
+    },
+    "VOICEACTRESS100_100": {
+      "morae": 50,
+      "n_speakers": 98,
+      "downsteps": [
+        8,
+        16,
+        21,
+        40,
+        41,
+        44
+      ],
+      "n_build": 78,
+      "downstep_bounds": [
+        -2.502,
+        -2.0,
+        -3.071,
+        -3.491,
+        -3.491,
+        -2.0
+      ],
+      "bound_q": 98.67,
+      "bound_n": 78,
+      "downstep_pos_bounds": [
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ],
+        [
+          -1.252,
+          1.2
+        ],
+        [
+          -1.2,
+          1.2
+        ]
+      ],
+      "pos_alpha": 0.00667,
+      "pos_n": [
+        78,
+        78,
+        77,
+        78,
+        78,
+        78
+      ]
+    }
+  },
+  "local_downstep": {
+    "seed": 0,
+    "build_frac": 0.8,
+    "familywise_err": 0.08,
+    "hard_cap_st": -2.0,
+    "pos_familywise_err": 0.04,
+    "pos_base_tol": 1.2,
+    "window": "diff[max(0,p-2):min(len,p+1)]",
+    "centroid_window": "diff[max(0,p-3):min(len,p+2)], weight=(-diff)^2",
+    "note": "calibrated on BUILD speakers only; hold-out never used"
+  }
+}

@@ -1,0 +1,17 @@
+#!/bin/bash
+set -e
+cd /mnt/d/自研模型/accent-conversion
+mkdir -p samples/rec17
+ffmpeg -y -v error -i "/mnt/c/Users/yasuk/Documents/录音/录音 (17).wav" \
+  -ac 1 -ar 48000 samples/rec17/rec17.wav
+cp "/mnt/c/Users/yasuk/Documents/录音/录音 (17).wav" samples/rec17/rec17_orig.wav 2>/dev/null || true
+/root/ac-env/bin/python - <<'PY'
+import soundfile as sf, numpy as np
+p='/mnt/d/自研模型/accent-conversion/samples/rec17/rec17.wav'
+info=sf.info(p); y,sr=sf.read(p,dtype='float64')
+if y.ndim>1: y=y.mean(axis=1)
+print(info.samplerate, info.channels, f'{len(y)/sr:.3f}s', 'peak %.4f'%np.abs(y).max())
+PY
+/root/mlenv/bin/python /mnt/d/自研模型/accent-conversion/scripts/ac_asr.py \
+  samples/rec17/rec17_asr.json samples/rec17/rec17.wav 2>&1 | tail -3
+cat samples/rec17/rec17_asr.json

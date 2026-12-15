@@ -1,0 +1,266 @@
+{
+  "mean_r": 0.8899542277021887,
+  "n_test": 19,
+  "detail": [
+    {
+      "sentence": "VOICEACTRESS100_006",
+      "morae": 27,
+      "r": 0.9456
+    },
+    {
+      "sentence": "VOICEACTRESS100_009",
+      "morae": 39,
+      "r": 0.9191
+    },
+    {
+      "sentence": "VOICEACTRESS100_010",
+      "morae": 28,
+      "r": 0.9558
+    },
+    {
+      "sentence": "VOICEACTRESS100_011",
+      "morae": 43,
+      "r": 0.8842
+    },
+    {
+      "sentence": "VOICEACTRESS100_012",
+      "morae": 31,
+      "r": 0.8673
+    },
+    {
+      "sentence": "VOICEACTRESS100_014",
+      "morae": 20,
+      "r": 0.9811
+    },
+    {
+      "sentence": "VOICEACTRESS100_017",
+      "morae": 37,
+      "r": 0.8241
+    },
+    {
+      "sentence": "VOICEACTRESS100_021",
+      "morae": 38,
+      "r": 0.9225
+    },
+    {
+      "sentence": "VOICEACTRESS100_028",
+      "morae": 55,
+      "r": 0.9364
+    },
+    {
+      "sentence": "VOICEACTRESS100_037",
+      "morae": 31,
+      "r": 0.9524
+    },
+    {
+      "sentence": "VOICEACTRESS100_038",
+      "morae": 41,
+      "r": 0.7561
+    },
+    {
+      "sentence": "VOICEACTRESS100_053",
+      "morae": 35,
+      "r": 0.8243
+    },
+    {
+      "sentence": "VOICEACTRESS100_073",
+      "morae": 39,
+      "r": 0.9522
+    },
+    {
+      "sentence": "VOICEACTRESS100_076",
+      "morae": 54,
+      "r": 0.8189
+    },
+    {
+      "sentence": "VOICEACTRESS100_082",
+      "morae": 43,
+      "r": 0.828
+    },
+    {
+      "sentence": "VOICEACTRESS100_083",
+      "morae": 35,
+      "r": 0.8999
+    },
+    {
+      "sentence": "VOICEACTRESS100_091",
+      "morae": 22,
+      "r": 0.9526
+    },
+    {
+      "sentence": "VOICEACTRESS100_094",
+      "morae": 82,
+      "r": 0.838
+    },
+    {
+      "sentence": "VOICEACTRESS100_095",
+      "morae": 50,
+      "r": 0.8505
+    }
+  ],
+  "minimal_pairs": {
+    "橋": [
+      -1.192,
+      0.015
+    ],
+    "箸": [
+      1.107,
+      1.048
+    ],
+    "雨": [
+      0.736,
+      0.764
+    ],
+    "飴": [
+      -1.608,
+      -0.037
+    ],
+    "花": [
+      -1.735,
+      0.141
+    ],
+    "鼻": [
+      -1.735,
+      0.141
+    ]
+  },
+  "directions_ok": {
+    "橋(尾高, 应上升)": true,
+    "箸(头高, 应下降)": true,
+    "雨(头高, 应下降)": false,
+    "飴(平板, 应上升)": true,
+    "花≈鼻(词内相同)": true
+  },
+  "gbm_baseline": 0.652,
+  "passed": false,
+  "epochs": 25,
+  "log": [
+    {
+      "epoch": 1,
+      "loss": 1.9912,
+      "minutes": 0.27
+    },
+    {
+      "epoch": 2,
+      "loss": 1.7293,
+      "minutes": 0.4
+    },
+    {
+      "epoch": 3,
+      "loss": 1.6442,
+      "minutes": 0.53
+    },
+    {
+      "epoch": 4,
+      "loss": 1.5673,
+      "minutes": 0.66
+    },
+    {
+      "epoch": 5,
+      "loss": 1.5191,
+      "minutes": 0.8
+    },
+    {
+      "epoch": 6,
+      "loss": 1.4884,
+      "minutes": 0.93
+    },
+    {
+      "epoch": 7,
+      "loss": 1.47,
+      "minutes": 1.06
+    },
+    {
+      "epoch": 8,
+      "loss": 1.4566,
+      "minutes": 1.19
+    },
+    {
+      "epoch": 9,
+      "loss": 1.4478,
+      "minutes": 1.32
+    },
+    {
+      "epoch": 10,
+      "loss": 1.4389,
+      "minutes": 1.45
+    },
+    {
+      "epoch": 11,
+      "loss": 1.4321,
+      "minutes": 1.59
+    },
+    {
+      "epoch": 12,
+      "loss": 1.4258,
+      "minutes": 1.72
+    },
+    {
+      "epoch": 13,
+      "loss": 1.4198,
+      "minutes": 1.85
+    },
+    {
+      "epoch": 14,
+      "loss": 1.4149,
+      "minutes": 1.98
+    },
+    {
+      "epoch": 15,
+      "loss": 1.4112,
+      "minutes": 2.12
+    },
+    {
+      "epoch": 16,
+      "loss": 1.4076,
+      "minutes": 2.25
+    },
+    {
+      "epoch": 17,
+      "loss": 1.4028,
+      "minutes": 2.38
+    },
+    {
+      "epoch": 18,
+      "loss": 1.4019,
+      "minutes": 2.51
+    },
+    {
+      "epoch": 19,
+      "loss": 1.3978,
+      "minutes": 2.65
+    },
+    {
+      "epoch": 20,
+      "loss": 1.3948,
+      "minutes": 2.79
+    },
+    {
+      "epoch": 21,
+      "loss": 1.3934,
+      "minutes": 2.92
+    },
+    {
+      "epoch": 22,
+      "loss": 1.3916,
+      "minutes": 3.05
+    },
+    {
+      "epoch": 23,
+      "loss": 1.3894,
+      "minutes": 3.18
+    },
+    {
+      "epoch": 24,
+      "loss": 1.3878,
+      "minutes": 3.3
+    },
+    {
+      "epoch": 25,
+      "loss": 1.388,
+      "minutes": 3.43
+    }
+  ],
+  "params_m": 0.414325,
+  "minutes": 3.43
+}

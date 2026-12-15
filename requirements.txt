@@ -1,0 +1,15 @@
+# Python >= 3.10
+numpy>=1.23
+scipy
+soundfile
+librosa
+pyworld
+praat-parselmouth
+torch>=2.0
+torchaudio>=2.0
+pyopenjtalk>=0.4
+pandas
+
+# Optional: only for the experimental --engine bigvgan path
+# (also needs the seed-vc BigVGAN code + nvidia/bigvgan_v2_22khz_80band_256x weights)
+# bigvgan is loaded from /mnt/d/自研模型/seed-vc by default (env SEEDVC_ROOT)
