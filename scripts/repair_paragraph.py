@@ -45,9 +45,9 @@ def main():
     ap.add_argument("--text-file", default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--max-st", type=float, default=6.0)
-    ap.add_argument("--strength", type=float, default=0.6)
-    ap.add_argument("--max-shift-st", type=float, default=2.5)
-    ap.add_argument("--engine", choices=["world", "psola", "bigvgan"], default="world")
+    ap.add_argument("--strength", type=float, default=1.0)
+    ap.add_argument("--max-shift-st", type=float, default=8.0)
+    ap.add_argument("--engine", choices=["world", "psola", "bigvgan"], default="psola")
     ap.add_argument("--tempo-native", action="store_true",
                     help="also move the speaking rate toward native (changes duration!)")
     a = ap.parse_args()

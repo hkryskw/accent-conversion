@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Japanese pitch-accent repair — public API.
 
-This is the packaged entry point. It wraps the verified pipeline (WORLD analysis/synthesis,
-100 ms log-F0 cosine buffer, phase-aligned equal-power splicing, optional style matching to
+This is the packaged entry point. It wraps the verified pipeline (PSOLA time-domain pitch
+moving, 100 ms cosine buffer, phase-aligned equal-power splicing, optional style matching to
 the closest of 97 JVS narrators) behind a small, stable interface.
 
-Defaults are deliberately LOW-impact:
-    engine="world"      (BigVGAN is available via engine="bigvgan" but on quiet recordings
-                         its re-synthesis produced audible electric buzz; use with care)
-    strength=0.6
-    max_shift_st=2.5    (so the maximum per-mora shift is 1.5 st by default)
+Defaults = ONE-PASS FULL correction with the transparent PSOLA engine:
+    engine="psola"      (time-domain grain moving; untouched regions stay bit-exact and
+                         sound like the original. "world" re-estimates the spectral
+                         envelope and changes the waveform even with zero correction;
+                         "bigvgan" is experimental and can buzz on quiet recordings)
+    strength=1.0
+    max_shift_st=8.0    (full course correction, single pass; do NOT iterate full)
     style=True          (target contour rescaled to the closest JVS narrator's pitch span)
     curve="linear"      (or "log": sign(f)*tau*ln(1+|f|/tau), compresses large excursions)
 
@@ -45,9 +47,9 @@ import jvs_prosody as jp  # noqa: E402
 import sentence_repair as SR  # noqa: E402
 
 STYLE_DB = os.path.join(ROOT, "dataset", "jvs100_style_vectors.npz")
-DEFAULT_ENGINE = "world"
-DEFAULT_STRENGTH = 0.6
-DEFAULT_MAX_SHIFT_ST = 2.5
+DEFAULT_ENGINE = "psola"
+DEFAULT_STRENGTH = 1.0
+DEFAULT_MAX_SHIFT_ST = 8.0
 
 
 # --------------------------------------------------------------------------- helpers
@@ -139,7 +141,7 @@ def repair_file(wav, text=None, out=None, *, text_parts=None, engine=DEFAULT_ENG
     text : transcript. Multi-sentence text is split on 。！？ into prediction parts.
     out : output WAV path (default: <input>_fixed.wav).
     text_parts : optional explicit list of sentence strings (overrides `text`).
-    engine : "world" (default) | "psola" | "bigvgan" (experimental, can buzz).
+    engine : "psola" (default) | "world" | "bigvgan" (experimental, can buzz).
     strength, max_shift_st : applied offset = strength * clip(field, ±max_shift_st).
         Defaults 0.6 / 2.5 -> at most ±1.5 st; raise only for large deviations.
     style : rescale the predicted target to the closest JVS narrator's pitch span.

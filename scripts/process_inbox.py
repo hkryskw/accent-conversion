@@ -337,7 +337,7 @@ def main():
             else:
                 fixed = os.path.join(OUT, f"{base}_fixed.wav")
                 try:
-                    info = _sr(raw, _utt, fixed, engine="world", mode="offset",
+                    info = _sr(raw, _utt, fixed, engine="psola", mode="offset",
                                tempo_native=True, text=text)
                 except SystemExit as e:
                     print(f"  [fixed] 跳过：{e}")

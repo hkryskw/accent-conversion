@@ -507,9 +507,9 @@ def _span_mask(spans, n_samples, sr, pad_ms=8.0, y=None, quiet_db=-20.0):
 
 
 def repair(wav, utt=None, out_path=None, frame_period=5.0, mode="offset", max_st=6.0,
-           engine="world", tempo_native=False, tempo_strength=None,
+           engine="psola", tempo_native=False, tempo_strength=None,
            tempo_first=False, text=None, dump_dir=None, text_parts=None,
-           strength=0.6, max_shift_st=2.5, target_override=None,
+           strength=1.0, max_shift_st=8.0, target_override=None,
            curve="linear", tau_st=1.0, deadzone_st=0.0):
     """Impose a standard contour on `wav`. Returns a dict of measurements.
 
@@ -1043,14 +1043,14 @@ def main():
                          "within-mora melody); replace = one value per mora (legacy)")
     ap.add_argument("--max-st", type=float, default=6.0,
                     help="cap on the per-mora correction in semitones")
-    ap.add_argument("--engine", choices=["world", "psola", "bigvgan"], default="world",
-                    help="world = re-estimate the spectral envelope (DEFAULT). "
-                         "psola = move original grains. PSOLA wins the identity test "
-                         "(corr 1.00 / SNR 193.7 dB vs 0.26 / -2.3 dB) but LOSES on the "
-                         "ear: its grains are placed from integrated F0 rather than true "
-                         "glottal epochs, so they interfere and sound glued/phlegmy. "
-                         "Identity tests cannot catch that because the displacement is "
-                         "zero. Choose psola only when experimenting with mark refinement.")
+    ap.add_argument("--engine", choices=["world", "psola", "bigvgan"], default="psola",
+                    help="psola = move original grains; untouched regions stay bit-exact "
+                         "and sound like the original (DEFAULT). world = WORLD "
+                         "analysis/synthesis; the re-synthesis itself changes the "
+                         "waveform/phase even with zero correction (identity test corr "
+                         "0.26 / SNR -2.3 dB vs PSOLA 1.00 / 193.7 dB) and on quiet "
+                         "recordings adds an audible buzzy/covered texture. bigvgan = "
+                         "experimental neural vocoder after WORLD (needs SEEDVC_ROOT).")
     ap.add_argument("--tempo-native", action="store_true",
                     help="after the pitch fix, move toward the native speaking rate "
                          "(ratio capped at %.1fx; pitch preserved)" % TEMPO_MAX)
@@ -1062,11 +1062,12 @@ def main():
     ap.add_argument("--tempo-first", action="store_true",
                     help="stretch BEFORE the pitch repair instead of after (tests which "
                          "order produces fewer artefacts)")
-    ap.add_argument("--strength", type=float, default=0.6,
-                    help="how much of the correction to apply, 0..1 (default 0.6). "
-                         "Lower = more natural, less corrected")
-    ap.add_argument("--max-shift-st", type=float, default=2.5,
-                    help="hard cap on the applied offset in semitones (default 2.5)")
+    ap.add_argument("--strength", type=float, default=1.0,
+                    help="how much of the correction to apply, 0..1 (default 1.0 = full, "
+                         "single pass with PSOLA). Lower = less corrected")
+    ap.add_argument("--max-shift-st", type=float, default=8.0,
+                    help="hard cap on the applied offset in semitones (default 8.0, i.e. "
+                         "effectively full correction). Do not iterate full correction.")
     ap.add_argument("--curve", choices=["linear", "log"], default="linear",
                     help="response curve for the field before strength/cap")
     ap.add_argument("--tau-st", type=float, default=1.0,

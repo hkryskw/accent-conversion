@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# local data / outputs (do NOT commit personal recordings or large corpora)
+samples/
+test_inbox/
+checkpoints/
+clean_jvs/
+raw_jvs/
+paired_train/
+baseline_outputs/
+tts_test/
+my_shadowing/
+my_shadowing_16k/
+
+# media / logs
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
